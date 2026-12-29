@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pool System Technology</title>
+<meta name="claude:search" content="Catálogo de productos de la marca Pool System Technology (P.S. Technology): filtros, bombas, luces LED, escaleras, accesorios de limpieza y accesorios empotrables para piscinas. Página única con buscador, tarjetas por categoría y fichas con características y modelos. Diseño en azul y blanco con el logo de la marca.">
+<meta name="description" content="Pool System Technology: filtros, bombas, luces LED, escaleras y accesorios para piscinas.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--azul:#0850a0;--azul2:#063d7a;--agua:#e9f2fc;--ink:#0e1b2c;--gris:#5b6878;--borde:#dbe4ee;--acento:#13b5e8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+a{color:var(--azul)}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--borde)}
+header .w{display:flex;align-items:center;gap:20px;height:68px}
+header img{height:46px;width:auto;display:block}
+nav{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;color:var(--ink);font-weight:500;font-size:15px;padding:10px 12px;border-radius:8px}
+nav a:hover,nav a:focus-visible{background:var(--agua);color:var(--azul)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:10px;background:var(--azul);color:#fff;text-decoration:none;font-weight:600;border:0;font-size:15px;cursor:pointer;flex:none}
+.btn:hover{background:var(--azul2)}
+.btn.claro{background:#fff;color:var(--azul)}
+.hero{background:var(--azul);color:#fff}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:center;padding-top:44px;padding-bottom:44px}
+h1,h2,h3{font-family:Saira,Inter,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5vw,52px);font-weight:800}
+.hero p{font-size:18px;max-width:34em;opacity:.92;margin:16px 0 24px}
+.cifras{display:flex;flex-wrap:wrap;gap:28px;margin-top:28px}
+.cifras b{display:block;font-family:Saira,sans-serif;font-size:34px;line-height:1}
+.cifras span{font-size:14px;opacity:.85}
+.collage{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:1fr 1fr;gap:12px;aspect-ratio:1.25}
+.collage div{background:#fff;border-radius:14px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.collage div:first-child{grid-row:span 2}
+.collage img{width:100%;height:100%;object-fit:contain}
+.barra{background:var(--agua);border-bottom:1px solid var(--borde)}
+.barra .w{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding-top:16px;padding-bottom:16px}
+.barra input{flex:1 1 260px;font:inherit;font-size:16px;min-height:46px;padding:0 14px;border:1px solid var(--borde);border-radius:10px;background:#fff}
+.barra input:focus-visible,.btn:focus-visible,.card:focus-visible,nav a:focus-visible{outline:3px solid var(--acento);outline-offset:2px}
+#cuenta{color:var(--gris);font-size:14px}
+section.cat{padding:44px 0 8px}
+section.cat header{all:unset;display:block}
+.cat h2{font-size:clamp(28px,3.4vw,38px);color:var(--azul)}
+.cat .lead{color:var(--gris);margin:6px 0 4px}
+.cat h3{font-size:19px;margin:24px 0 12px;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.card{border:1px solid var(--borde);border-radius:14px;background:#fff;padding:0;text-align:left;font:inherit;color:inherit;cursor:pointer;display:flex;flex-direction:column;overflow:hidden;transition:box-shadow .15s,transform .15s}
+.card:hover{box-shadow:0 8px 24px rgba(8,80,160,.14);transform:translateY(-2px)}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+.foto{aspect-ratio:1;background:#fff;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--borde)}
+.foto img{width:100%;height:100%;object-fit:contain;padding:10px}
+.ph{width:100%;height:100%;background:var(--agua);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--azul)}
+.ph b{font-family:Saira,sans-serif;font-size:44px;line-height:1;border:5px solid var(--azul);padding:6px 12px 2px}
+.ph span{font-size:12px;letter-spacing:.2em;font-weight:600}
+.txt{padding:12px 14px 16px}
+.mod{font-size:13px;color:var(--azul);font-weight:600}
+.nom{font-weight:600;line-height:1.3;margin-top:2px}
+.sp{font-size:14px;color:var(--gris);margin-top:4px}
+.vacio{padding:32px 0;color:var(--gris)}
+#contacto{background:var(--azul);color:#fff;margin-top:56px}
+#contacto .w{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;padding-top:48px;padding-bottom:48px}
+#contacto h2{font-size:clamp(28px,3.4vw,40px)}
+#contacto p{margin:10px 0 0;font-size:18px;opacity:.92}
+.mail{font-weight:600;font-size:20px;color:#fff;word-break:break-all}
+footer{background:var(--azul2);color:#c9d8ea;font-size:14px}
+footer .w{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;padding-top:18px;padding-bottom:18px}
+dialog{border:0;border-radius:16px;padding:0;width:min(860px,calc(100vw - 24px));max-height:calc(100vh - 32px);color:var(--ink)}
+dialog::backdrop{background:rgba(6,30,60,.55)}
+.dlg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+.dlg .foto{border:0;border-right:1px solid var(--borde);aspect-ratio:auto;min-height:320px}
+.dlg .det{padding:24px 24px 28px;position:relative}
+.dlg h3{font-size:26px;color:var(--ink);margin:4px 40px 10px 0}
+.dlg ul{margin:12px 0 0;padding-left:20px}
+.dlg li{margin:3px 0}
+.dlg table{width:100%;border-collapse:collapse;margin-top:16px;font-size:15px}
+.dlg th,.dlg td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--borde);vertical-align:top}
+.dlg th{font-size:13px;color:var(--gris);font-weight:600}
+.cerrar{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:10px;border:0;background:var(--agua);color:var(--azul);font-size:24px;cursor:pointer}
+.dlg .btn{margin-top:22px}
+@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr)}#contacto .w{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){header .w{gap:10px}header img{height:38px}header .btn{display:none}.dlg{grid-template-columns:minmax(0,1fr)}.dlg .foto{border-right:0;border-bottom:1px solid var(--borde);min-height:220px;max-height:300px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.txt{padding:10px}.nom{font-size:15px}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<a href="#inicio" aria-label="Pool System Technology, inicio"><img src="img/logo-ps.png" alt="P.S. Technology" width="57" height="46"></a>
+<nav id="menu" aria-label="Categorías"></nav>
+<a class="btn" href="#contacto">Contacto</a>
+</div></header>
+<main id="inicio">
+<div class="hero"><div class="w">
+<div>
+<h1>Equipos para piscinas Pool System Technology</h1>
+<p>Filtros, bombas, luces LED, escaleras y accesorios para piscinas residenciales y comerciales, fabricados en una planta de alrededor de 30 000 m² en Guangzhou, China, que exporta a más de 20 países.</p>
+<a class="btn claro" href="#catalogo">Ver catálogo</a>
+<div class="cifras" id="cifras"></div>
+</div>
+<div class="collage" aria-hidden="true">
+<div><img src="img/f-nbs.webp" alt=""></div>
+<div><img src="img/bomba-stp.webp" alt=""></div>
+<div><img src="img/esc-sf.webp" alt=""></div>
+</div>
+</div></div>
+<div class="barra" id="catalogo"><div class="w">
+<input id="q" type="search" placeholder="Buscar por producto o modelo (ej. skimmer, SFP, A5002)" aria-label="Buscar en el catálogo">
+<span id="cuenta" aria-live="polite"></span>
+</div></div>
+<div class="w" id="cats"></div>
+<section id="contacto"><div class="w">
+<div>
+<h2>¿Necesitas una cotización o una ficha técnica?</h2>
+<p>Escríbenos con el modelo y la cantidad, y te respondemos por correo.</p>
+<p><span class="mail" data-correo></span></p>
+</div>
+<a class="btn claro" data-correo-link href="#">Escribir un correo</a>
+</div></section>
+</main>
+<footer><div class="w"><span>© Pool System Technology</span><span data-correo></span></div></footer>
+<dialog id="ficha" aria-label="Ficha del producto"><div class="dlg" id="fichaC"></div></dialog>
+<script>
+{
+const CORREO='sales@poolsystemtechnology.com';
+const D={"cats": [{"id": "filtros", "n": "Filtros", "d": "Filtros de arena bobinados, laminados y de cartucho."}, {"id": "bombas", "n": "Bombas", "d": "Bombas autocebantes para piscinas residenciales y comerciales."}, {"id": "luces", "n": "Luces LED", "d": "Luces LED subacuáticas de acero inoxidable y ABS."}, {"id": "escaleras", "n": "Escaleras", "d": "Escaleras de acero inoxidable SS304 y SS316."}, {"id": "limpieza", "n": "Accesorios de limpieza", "d": "Tubos telescópicos, cabezales, saca hojas y escobillas."}, {"id": "empotrables", "n": "Accesorios empotrables", "d": "Skimmers, boquillas, sumideros, rejillas y cajas de paso."}], "items": [{"cat": "filtros", "sub": "Filtros bobinados (doble bobina)", "mod": "Superb · superior", "nom": "Filtro de arena serie Superb, montaje superior", "img": "f-nbt", "desc": "Diseñado para piscinas privadas y públicas, con arena sílica como medio filtrante clásico: la opción más usada para mantener el agua cristalina.", "feat": ["Tanque 100 % fibra de vidrio y resina", "Válvula 100 % ABS sin material reciclado", "Garantía de 2 años (serie Superb)", "Vida útil del tanque de 10 años"], "models": [["NBT16", "16\" · 35 kg de cuarzo · 6.3 m³/h"], ["NBT18", "18\" · 50 kg · 7 m³/h"], ["NBT20", "20\" · 80 kg · 10 m³/h"], ["NBT24", "24\" · 160 kg · 15 m³/h"], ["NBT30", "30\" · 220 kg · 22 m³/h"], ["NBT32", "32\" · 350 kg · 25 m³/h"]]}, {"cat": "filtros", "sub": "Filtros bobinados (doble bobina)", "mod": "Superb · lateral", "nom": "Filtro de arena serie Superb, montaje lateral", "img": "f-nbs", "desc": "Diseñado para piscinas privadas y públicas, con arena sílica como medio filtrante clásico: la opción más usada para mantener el agua cristalina.", "feat": ["Tanque 100 % fibra de vidrio y resina", "Válvula 100 % ABS sin material reciclado", "Garantía de 2 años (serie Superb)", "Vida útil del tanque de 10 años"], "models": [["NBS36", "36\" · 400 kg de cuarzo · 30 m³/h · multiport 2\""], ["NBS48", "48\" · 900 kg · 50 m³/h · multiport 2\""]]}, {"cat": "filtros", "sub": "Filtros bobinados (doble bobina)", "mod": "Superb · horizontal", "nom": "Filtro de arena comercial horizontal serie Superb", "img": null, "desc": "Diseñado para piscinas comerciales, acuarios y parques acuáticos, con arena sílica como medio filtrante clásico.", "feat": ["Tanque 100 % fibra de vidrio y resina", "Válvula 100 % ABS sin material reciclado", "Garantía de 2 años (serie Superb)", "Vida útil del tanque de 10 años"], "models": []}, {"cat": "filtros", "sub": "Filtros bobinados (doble bobina)", "mod": "Superb · vertical", "nom": "Filtro de arena comercial vertical serie Superb", "img": null, "desc": "Diseñado para piscinas comerciales, acuarios y parques acuáticos, con arena sílica como medio filtrante clásico.", "feat": ["Tanque 100 % fibra de vidrio y resina", "Válvula 100 % ABS sin material reciclado", "Garantía de 2 años (serie Superb)", "Vida útil del tanque de 10 años"], "models": []}, {"cat": "filtros", "sub": "Filtros de cartucho", "mod": "Cartucho", "nom": "Filtro de cartucho", "img": "f-cartucho", "desc": "Filtro de cartucho para piscinas residenciales, sin arena: el cartucho se lava y se reemplaza.", "feat": ["Cuerpo de plástico reforzado", "Conexiones de 1½\""], "models": [["WL-ZXG25", "2.25 m² de filtrado · 5.5 m³/h"], ["WL-ZXG50", "4.63 m² · 11.4 m³/h"], ["WL-ZXG75", "7.0 m² · 17 m³/h"], ["WL-ZXG100", "9.4 m² · 22.9 m³/h"]]}, {"cat": "filtros", "sub": "Filtros laminados", "mod": "Laminado · superior", "nom": "Filtro de arena laminado, montaje superior", "img": null, "desc": "Diseñado para piscinas privadas y públicas, con arena sílica como medio filtrante clásico: la opción más usada para mantener el agua cristalina. Recubrimiento gel-coat interno y externo que deja el tanque más liso, estético y ecológico.", "feat": ["Tanque de fibra de vidrio laminado", "Acabado gel-coat interno y externo"], "models": []}, {"cat": "filtros", "sub": "Filtros laminados", "mod": "Laminado · lateral", "nom": "Filtro de arena laminado, montaje lateral", "img": null, "desc": "Diseñado para piscinas privadas y públicas, con arena sílica como medio filtrante clásico: la opción más usada para mantener el agua cristalina. Recubrimiento gel-coat interno y externo que deja el tanque más liso, estético y ecológico.", "feat": ["Tanque de fibra de vidrio laminado", "Acabado gel-coat interno y externo"], "models": []}, {"cat": "bombas", "sub": "", "mod": "SFP", "nom": "Bomba para piscina serie SFP", "img": "bomba-sfp", "desc": "Bomba autocebante con prefiltro y tapa transparente.", "feat": ["Protector térmico T1 (EE.UU.)", "Aislamiento clase F", "Protección IP55", "Temperatura del agua de 5 a 50 °C", "Presión máxima de trabajo 0.3 MPa", "Temperatura ambiente máxima 50 °C", "Succión máxima 3 m", "Motor con bobinado 100 % cobre"], "models": []}, {"cat": "bombas", "sub": "", "mod": "STP", "nom": "Bomba para piscina serie STP", "img": "bomba-stp", "desc": "Bomba autocebante con prefiltro y tapa transparente.", "feat": ["Protector térmico T1 (EE.UU.)", "Aislamiento clase F", "Protección IP55", "Temperatura del agua de 5 a 50 °C", "Presión máxima de trabajo 0.3 MPa", "Temperatura ambiente máxima 50 °C", "Motor con bobinado 100 % cobre"], "models": []}, {"cat": "bombas", "sub": "", "mod": "SUPB", "nom": "Bomba para piscina serie SUPB", "img": null, "desc": "Bomba autocebante de uso intensivo.", "feat": ["Protector térmico T1 (EE.UU.)", "Aislamiento clase F", "Protección IP55", "Temperatura del agua de 5 a 50 °C", "Presión máxima de trabajo 0.3 MPa", "Temperatura ambiente máxima 50 °C", "Succión máxima 3 m", "Reforzada con anillo de acero inoxidable", "Incluye uniones reductoras", "Motor con bobinado 100 % cobre"], "models": []}, {"cat": "bombas", "sub": "", "mod": "SWPB", "nom": "Bomba para piscina serie SWPB", "img": "bomba-swpb", "desc": "Bomba autocebante de uso intensivo.", "feat": ["Protector térmico T1 (EE.UU.)", "Aislamiento clase F", "Protección IP55", "Temperatura del agua de 5 a 50 °C", "Presión máxima de trabajo 0.3 MPa", "Temperatura ambiente máxima 50 °C", "Succión máxima 3 m", "Reforzada con anillo de acero inoxidable", "Incluye uniones reductoras", "Motor con bobinado 100 % cobre"], "models": []}, {"cat": "bombas", "sub": "", "mod": "SWIM", "nom": "Bomba para piscina serie SWIM", "img": null, "desc": "Bomba autocebante para piscinas residenciales.", "feat": ["Protector térmico T1 (EE.UU.)", "Aislamiento clase F", "Protección IP55", "Temperatura del agua de 5 a 50 °C", "Presión máxima de trabajo 0.3 MPa", "Temperatura ambiente máxima 50 °C", "Succión máxima 2.5 m", "Motor con bobinado 100 % cobre"], "models": []}, {"cat": "bombas", "sub": "", "mod": "SWIM S1", "nom": "Bomba para piscina serie SWIM S1", "img": null, "desc": "Bomba autocebante para piscinas residenciales.", "feat": ["Protector térmico T1 (EE.UU.)", "Aislamiento clase F", "Protección IP55", "Temperatura del agua de 5 a 50 °C", "Presión máxima de trabajo 0.3 MPa", "Temperatura ambiente máxima 50 °C", "Succión máxima 2.5 m", "Motor con bobinado 100 % cobre"], "models": []}, {"cat": "bombas", "sub": "", "mod": "SWIM (S)2", "nom": "Bomba para piscina serie SWIM (S)2", "img": null, "desc": "Bomba autocebante para piscinas residenciales.", "feat": ["Protector térmico T1 (EE.UU.)", "Aislamiento clase F", "Protección IP55", "Temperatura del agua de 5 a 50 °C", "Presión máxima de trabajo 0.3 MPa", "Temperatura ambiente máxima 50 °C", "Succión máxima 2.5 m", "Motor con bobinado 100 % cobre"], "models": []}, {"cat": "bombas", "sub": "", "mod": "WTB", "nom": "Bomba de alto caudal serie WTB", "img": "bomba-wtb", "desc": "Bomba de gran caudal para piscinas grandes, cascadas y fuentes.", "feat": ["Protector térmico T1 (EE.UU.)", "Aislamiento clase F", "Protección IP55", "Temperatura del agua de 5 a 50 °C", "Presión máxima de trabajo 0.3 MPa", "Temperatura ambiente máxima 50 °C", "Motor con bobinado 100 % cobre"], "models": []}, {"cat": "luces", "sub": "", "mod": "601S", "nom": "Luz LED subacuática plana de acero inoxidable", "img": "luz-inox-plana", "desc": "Luz LED subacuática de montaje plano en pared, cuerpo de acero inoxidable.", "feat": [], "models": []}, {"cat": "luces", "sub": "", "mod": "602S", "nom": "Luz LED subacuática plana de acero inoxidable", "img": "luz-inox-plana", "desc": "Luz LED subacuática de montaje plano en pared, cuerpo de acero inoxidable.", "feat": [], "models": []}, {"cat": "luces", "sub": "", "mod": "603P", "nom": "Luz LED subacuática plana de ABS", "img": "luz-abs-plana", "desc": "Luz LED subacuática de montaje plano en pared, cuerpo de ABS.", "feat": [], "models": []}, {"cat": "luces", "sub": "", "mod": "604P", "nom": "Luz LED subacuática plana de ABS", "img": "luz-abs-plana", "desc": "Luz LED subacuática de montaje plano en pared, cuerpo de ABS.", "feat": [], "models": []}, {"cat": "luces", "sub": "", "mod": "605P", "nom": "Luz LED subacuática plana de ABS", "img": "luz-abs-plana", "desc": "Luz LED subacuática de montaje plano en pared, cuerpo de ABS.", "feat": [], "models": []}, {"cat": "escaleras", "sub": "", "mod": "MU", "nom": "Escalera para piscina serie MU", "img": null, "desc": "Escalera de acero inoxidable para piscina.", "feat": ["Acero inoxidable SS304 o SS316", "Tubo de Ø43 mm", "Espesor del tubo: 1.0 mm (SS304) y 1.2 mm (SS316)", "Incluye tornillos, herramienta, tapa de acero y empaque", "De 2, 3, 4 y 5 pasos"], "models": []}, {"cat": "escaleras", "sub": "", "mod": "OF", "nom": "Escalera para piscina serie OF", "img": "esc-of", "desc": "Escalera de acero inoxidable para piscina.", "feat": ["Acero inoxidable SS304 o SS316", "Tubo de Ø43 mm", "Espesor del tubo: 1.0 mm (SS304) y 1.2 mm (SS316)", "Incluye tornillos, herramienta, tapa de acero y empaque", "De 2, 3, 4 y 5 pasos"], "models": [["OF415", "4 pasos · largo 1960 mm"], ["OF515", "5 pasos · largo 1960 mm"]]}, {"cat": "escaleras", "sub": "", "mod": "SF", "nom": "Escalera para piscina serie SF", "img": "esc-sf", "desc": "Escalera de acero inoxidable para piscina.", "feat": ["Acero inoxidable SS304 o SS316", "Tubo de Ø43 mm", "Espesor del tubo: 1.0 mm (SS304) y 1.2 mm (SS316)", "Incluye tornillos, herramienta, tapa de acero y empaque", "De 2, 3, 4 y 5 pasos"], "models": [["SF215", "2 pasos · altura 1300 mm · 7.4 kg"], ["SF315", "3 pasos · 1550 mm · 8.1 kg"], ["SF415", "4 pasos · 1800 mm · 9.6 kg"], ["SF515", "5 pasos · 2050 mm · 11 kg"]]}, {"cat": "escaleras", "sub": "", "mod": "SL", "nom": "Escalera para piscina serie SL", "img": "esc-sl", "desc": "Escalera de acero inoxidable para piscina.", "feat": ["Acero inoxidable SS304 o SS316", "Tubo de Ø43 mm", "Espesor del tubo: 1.0 mm (SS304) y 1.2 mm (SS316)", "Incluye tornillos, herramienta, tapa de acero y empaque", "De 2, 3, 4 y 5 pasos"], "models": [["SL215", "2 pasos · altura 1300 mm · 7.2 kg"], ["SL315", "3 pasos · 1550 mm · 8.5 kg"], ["SL415", "4 pasos · 1800 mm · 10 kg"], ["SL515", "5 pasos · 2050 mm · 11 kg"]]}, {"cat": "limpieza", "sub": "Tubos telescópicos", "mod": "A1001", "nom": "Tubo telescópico", "img": "tubo", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Tubos telescópicos", "mod": "A1003", "nom": "Tubo telescópico", "img": "tubo", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Cabezales de aspiradora", "mod": "A2008", "nom": "Cabezal de aspiradora", "img": "cabezal", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Cabezales de aspiradora", "mod": "A2013", "nom": "Cabezal de aspiradora", "img": "cabezal", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Cabezales de aspiradora", "mod": "A2016", "nom": "Cabezal de aspiradora", "img": "cabezal", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Cabezales de aspiradora", "mod": "A2023", "nom": "Cabezal de aspiradora", "img": "cabezal", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Saca hojas", "mod": "A3007", "nom": "Saca hojas de malla larga", "img": "sacahojas-malla", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Saca hojas", "mod": "A3011", "nom": "Saca hojas de malla larga", "img": "sacahojas-malla", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Saca hojas", "mod": "A3012", "nom": "Saca hojas de malla larga", "img": "sacahojas-malla", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Saca hojas", "mod": "A4004", "nom": "Saca hojas", "img": "sacahojas", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Saca hojas", "mod": "A4007", "nom": "Saca hojas", "img": "sacahojas", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Saca hojas", "mod": "A4012", "nom": "Saca hojas", "img": "sacahojas", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Escobillas", "mod": "A5001", "nom": "Escobilla de 18\"", "img": "esc-a5001", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Escobillas", "mod": "A5002", "nom": "Escobilla de 18\" con mango y contorno de aluminio", "img": "esc-a5002", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Escobillas", "mod": "A5004", "nom": "Escobilla de 18\" con cerdas de acero inoxidable y contorno de aluminio", "img": "esc-a5004", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Escobillas", "mod": "A5005", "nom": "Escobilla para piscina", "img": "esc-a5001", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Escobillas", "mod": "A5006", "nom": "Escobilla para piscina", "img": "esc-a5001", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Escobillas", "mod": "A5007", "nom": "Escobilla para piscina", "img": "esc-a5001", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Escobillas", "mod": "A5008", "nom": "Escobilla para piscina", "img": "esc-a5001", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Escobillas", "mod": "A5012", "nom": "Escobilla para piscina", "img": "esc-a5001", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Escobillas", "mod": "A5013", "nom": "Escobilla para piscina", "img": "esc-a5001", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Escobillas", "mod": "A5015", "nom": "Escobilla para piscina", "img": "esc-a5001", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Escobillas", "mod": "A5016", "nom": "Escobilla para piscina", "img": "esc-a5001", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Escobillas", "mod": "A5017", "nom": "Escobilla para piscina", "img": "esc-a5001", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Escobillas", "mod": "A5018", "nom": "Escobilla para piscina", "img": "esc-a5001", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Escobillas", "mod": "A5025", "nom": "Escobilla para piscina", "img": "esc-a5001", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "limpieza", "sub": "Escobillas", "mod": "A5026", "nom": "Escobilla para piscina", "img": "esc-a5001", "desc": "Accesorio de limpieza para piscina.", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Rejillas y sumideros", "mod": "SP1031", "nom": "Rejilla de fondo cuadrada 9\" × 9\"", "img": "sp1031", "desc": "", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Rejillas y sumideros", "mod": "SP1032", "nom": "Rejilla de fondo cuadrada 12\" × 12\"", "img": "sp1032", "desc": "", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Rejillas y sumideros", "mod": "SP1030", "nom": "Tapa redonda para sumidero", "img": "sp1030", "desc": "", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Rejillas y sumideros", "mod": "PA01467C", "nom": "Sumidero de fondo para piscina de concreto", "img": "pa01467", "desc": "Conexión 2\"", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Rejillas y sumideros", "mod": "PA01467V", "nom": "Sumidero de fondo para piscina de liner", "img": "pa01467", "desc": "Conexión 2\"", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Rejillas y sumideros", "mod": "Rejilla 1C", "nom": "Rejilla de una conexión", "img": null, "desc": "", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Rejillas y sumideros", "mod": "Rejilla 3C", "nom": "Rejilla de tres conexiones", "img": null, "desc": "", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Skimmers", "mod": "PA00249C", "nom": "Skimmer estándar para piscina de concreto", "img": "pa00249c", "desc": "", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Skimmers", "mod": "PA00249V", "nom": "Skimmer estándar para piscina de liner", "img": "pa00249v", "desc": "Conexiones 1½\" y 2\"", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Skimmers", "mod": "PA00252C", "nom": "Skimmer de boca ancha para piscina de concreto", "img": "pa00252c", "desc": "", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Skimmers", "mod": "PA00252V", "nom": "Skimmer de boca ancha para piscina de liner", "img": "pa00252c", "desc": "", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Boquillas", "mod": "PA00295C", "nom": "Boquilla de retorno de pared para concreto", "img": "pa00295c", "desc": "Conexión 2\" · Ø118.9 mm", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Boquillas", "mod": "PA00295V", "nom": "Boquilla de retorno de pared para liner", "img": "pa00295v", "desc": "Conexión 2\" · Ø118.9 mm · incluye empaques", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Boquillas", "mod": "PA00298", "nom": "Boquilla de retorno de pared", "img": "pa00298", "desc": "Conexión 2\" · Ø118.9 mm", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Boquillas", "mod": "PA00300", "nom": "Boquilla de aspirado de pared", "img": "pa00300", "desc": "Conexión 2\" · Ø118.9 mm", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Boquillas", "mod": "PA00330", "nom": "Boquilla de retorno de pared con unión", "img": "pa00330", "desc": "Conexión 2\" · Ø118.9 mm · incluye empaques", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Boquillas", "mod": "PADF2825C", "nom": "Boquilla de fondo para piscina de concreto", "img": "padf2825c", "desc": "Ø108 mm · conexión de 50 mm", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Boquillas", "mod": "SP1019", "nom": "Boquilla de retorno", "img": null, "desc": "", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Boquillas", "mod": "SP1022", "nom": "Receptáculo de aspirado 1½\"", "img": "sp1022", "desc": "Conexión 1½\"", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Boquillas", "mod": "SP1024", "nom": "Boquilla de retorno", "img": null, "desc": "", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Boquillas", "mod": "SP1434", "nom": "Boquilla de hidromasaje", "img": "sp1434", "desc": "", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Boquillas", "mod": "SP1450T", "nom": "Boquilla", "img": null, "desc": "", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Instalación de luces", "mod": "PA00324", "nom": "Conducto pasamuro", "img": null, "desc": "", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Instalación de luces", "mod": "PA00324E", "nom": "Conducto pasamuro", "img": null, "desc": "", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Instalación de luces", "mod": "PA15861", "nom": "Caja de paso para luces", "img": "pa15861", "desc": "129 × 129 mm", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Instalación de luces", "mod": "PA15862", "nom": "Caja de paso para luces", "img": "pa15862", "desc": "129 × 129 mm", "feat": [], "models": []}, {"cat": "empotrables", "sub": "Competencia", "mod": "Andarivel Ø15", "nom": "Andarivel tipo diamante de 15 cm de diámetro", "img": "andarivel", "desc": "", "feat": [], "models": []}]};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const $=i=>document.getElementById(i);
+document.querySelectorAll('[data-correo]').forEach(e=>e.textContent=CORREO);
+document.querySelectorAll('[data-correo-link]').forEach(e=>e.href='mailto:'+CORREO);
+$('menu').innerHTML=D.cats.map(c=>`<a href="#${c.id}">${esc(c.n)}</a>`).join('');
+const conModelos=D.items.reduce((n,p)=>n+Math.max(1,p.models.length),0);
+$('cifras').innerHTML=[[D.cats.length,'categorías'],[D.items.length,'productos'],[conModelos,'modelos y medidas']].map(([n,t])=>`<div><b>${n}</b><span>${t}</span></div>`).join('');
+const foto=p=>p.img?`<img src="img/${esc(p.img)}.webp" alt="${esc(p.nom)}" loading="lazy">`:`<div class="ph"><b>P.S.</b><span>TECHNOLOGY</span></div>`;
+const card=(p,i)=>`<button class="card" data-i="${i}"><div class="foto">${foto(p)}</div><div class="txt"><div class="mod">${esc(p.mod)}</div><div class="nom">${esc(p.nom)}</div>${p.models.length?`<div class="sp">${p.models.length} modelos</div>`:p.desc&&p.cat==='empotrables'?`<div class="sp">${esc(p.desc)}</div>`:''}</div></button>`;
+function draw(){
+  const q=$('q').value.trim().toLowerCase();
+  const ok=p=>!q||[p.mod,p.nom,p.sub,p.desc,...p.models.map(m=>m[0])].join(' ').toLowerCase().includes(q);
+  let n=0;
+  $('cats').innerHTML=D.cats.map(c=>{
+    const its=D.items.map((p,i)=>[p,i]).filter(([p])=>p.cat===c.id&&ok(p));
+    n+=its.length; if(!its.length) return '';
+    const subs=[...new Set(its.map(([p])=>p.sub))];
+    const body=subs.map(s=>(s?`<h3>${esc(s)}</h3>`:'')+`<div class="grid">${its.filter(([p])=>p.sub===s).map(([p,i])=>card(p,i)).join('')}</div>`).join('');
+    return `<section class="cat" id="${c.id}"><h2>${esc(c.n)}</h2><p class="lead">${esc(c.d)}</p>${body}</section>`;
+  }).join('')||'<p class="vacio">No encontramos productos con esa búsqueda.</p>';
+  $('cuenta').textContent=q?`${n} resultado${n===1?'':'s'}`:'';
+}
+function abrir(i){
+  const p=D.items[i];
+  $('fichaC').innerHTML=`<div class="foto">${foto(p)}</div><div class="det"><button class="cerrar" aria-label="Cerrar">×</button><div class="mod">${esc(p.mod)}</div><h3>${esc(p.nom)}</h3>${p.desc?`<p>${esc(p.desc)}</p>`:''}${p.feat.length?`<ul>${p.feat.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>`:''}${p.models.length?`<table><thead><tr><th>Modelo</th><th>Medida y caudal</th></tr></thead><tbody>${p.models.map(m=>`<tr><td><b>${esc(m[0])}</b></td><td>${esc(m[1])}</td></tr>`).join('')}</tbody></table>`:''}<a class="btn" href="mailto:${CORREO}?subject=${encodeURIComponent('Consulta '+p.mod+' – '+p.nom)}">Consultar este producto</a><p class="sp">${CORREO}</p></div>`;
+  $('ficha').showModal();
+}
+$('cats').addEventListener('click',e=>{const b=e.target.closest('.card');if(b)abrir(+b.dataset.i)});
+$('ficha').addEventListener('click',e=>{if(e.target.closest('.cerrar')||e.target===$('ficha'))$('ficha').close()});
+$('q').addEventListener('input',draw);
+draw();
+}
+</script>
+</body>
+</html>
