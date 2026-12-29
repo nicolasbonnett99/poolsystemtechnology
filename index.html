@@ -164,6 +164,26 @@ dialog::backdrop{background:rgba(6,30,60,.6)}
 .dlg td:first-child{white-space:nowrap}
 .cerrar{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:10px;border:0;background:var(--agua);color:var(--azul);font-size:24px;cursor:pointer;z-index:2}
 .dlg .btn{margin-top:22px}
+.flota{position:fixed;right:16px;bottom:16px;z-index:40;display:flex;flex-direction:column;gap:14px;align-items:flex-end;pointer-events:none}
+.fcard{pointer-events:auto;position:relative;width:320px;background:#fff;border:3px solid #f5a623;border-radius:16px;padding:34px 18px 14px;box-shadow:0 14px 40px rgba(6,30,60,.28);animation:sube .35s ease-out}
+.fcard.au{border-color:var(--azul)}
+.fcard[hidden]{display:none}
+@keyframes sube{from{transform:translateY(20px);opacity:0}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.fcard{animation:none}}
+.fx{position:absolute;top:6px;right:6px;width:36px;height:36px;border:0;background:transparent;color:#5b6878;font-size:24px;line-height:1;cursor:pointer;border-radius:8px}
+.fx:hover{background:var(--agua)}
+.ficon{position:absolute;top:-28px;left:50%;transform:translateX(-50%);width:56px;height:56px;border-radius:50%;background:#fff;border:3px solid #f5a623;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(6,30,60,.18)}
+.au .ficon{border-color:var(--azul)}
+.ficon span{font:900 17px Saira,sans-serif;color:#c8102e}
+.fcard h3{font-size:19px;color:var(--azul2);text-align:center;margin:0 6px 10px}
+.rbl{display:flex;align-items:center;gap:10px}
+.rbl b{flex:none;background:#c8102e;color:#fff;font:800 18px Saira,sans-serif;padding:5px 9px;border-radius:8px}
+.rbl span{font-size:15px;color:var(--ink);line-height:1.35}
+.aul{display:flex;gap:10px;align-items:flex-start}
+.aul img{flex:none;margin-top:2px}
+.aul p{margin:0;font-size:14px;color:#2b3a4d;line-height:1.45}
+.flink{display:inline-block;margin-top:10px;font-size:14px;font-weight:600;color:var(--azul)}
+@media(max-width:640px){.flota{left:12px;right:12px;bottom:12px;align-items:stretch}.fcard{width:auto}.fcard h3{font-size:17px}.aul p{font-size:13px}}
 .pop{border:0;border-radius:18px;padding:0;width:min(460px,calc(100vw - 24px));box-shadow:0 30px 80px rgba(0,0,0,.35)}
 .pop .in{padding:26px 26px 24px;position:relative;text-align:left}
 .pop .sello{display:flex;align-items:center;gap:14px;margin-bottom:14px}
@@ -267,10 +287,14 @@ dialog::backdrop{background:rgba(6,30,60,.6)}
 </main>
 <footer><div class="w"><span>© Pool System Technology</span><span data-correo></span></div></footer>
 <dialog id="ficha" aria-label="Product sheet"><div class="dlg" id="fichaC"></div></dialog>
-<dialog id="aviso" class="pop" aria-labelledby="avisoT"><div class="in"><button class="cerrar" aria-label="Close">×</button>
-<div class="sello"><img src="img/logo-ps.png" alt="P.S. Technology" width="65" height="52"><span>✓ Original</span></div>
-<h3 id="avisoT" data-t="secT">Buy only genuine P.S. Technology products</h3><p data-t="secP"></p>
-<div class="acc"><button class="btn" id="avisoOk" data-t="secB1">Understood</button><a class="btn sec2" id="avisoMail" href="#" data-t="secB2">Verify a product</a></div></div></dialog>
+<div class="flota" id="flota" aria-live="polite">
+<aside class="fcard rb" id="fRebate" hidden><button class="fx" aria-label="Close">×</button><div class="ficon" aria-hidden="true"><span>3%</span></div>
+<h3><span aria-hidden="true">🎁 </span><span data-t="rbT">Volume rebate</span></h3><div class="rbl"><b>+3%</b><span data-t="rbP"></span></div>
+<a class="flink" id="rbMail" href="#" data-t="rbB">Ask about rebates</a></aside>
+<aside class="fcard au" id="fAuth" hidden><button class="fx" aria-label="Close">×</button><div class="ficon" aria-hidden="true"><svg viewBox="0 0 48 48" width="34" height="34"><path d="M24 4 8 10v12c0 10 7 18 16 22 9-4 16-12 16-22V10z" fill="#0850a0"/><path d="m16 24 6 6 11-12" fill="none" stroke="#ffd23f" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<h3 data-t="secT">Buy only genuine P.S. Technology products</h3><div class="aul"><img src="img/logo-ps.png" alt="P.S. Technology" width="45" height="36"><p data-t="secP"></p></div>
+<a class="flink" id="avisoMail" href="#" data-t="secB2">Verify a product</a></aside>
+</div>
 <dialog id="visor" aria-label="Photo"><button class="cerrar" aria-label="Close">×</button><img id="visorI" alt=""></dialog>
 <script>
 {
@@ -290,7 +314,7 @@ nEye:'Projects & news',nT:'Our equipment at work',nP:'Plant rooms built with fil
 dEye:'Distributors wanted',dT:'Become a <em>distributor</em>',dSub:(n,m)=>`Take ${n} factory-direct SKUs to your market. We already ship from Guangzhou to more than 20 countries across the Americas, Europe, the Middle East, Africa and Asia-Pacific. Your country can be next.`,lg1:'Our factory',lg2:m=>`Countries we already ship to`,
 v1t:'Factory-direct prices',v1d:'Buy straight from the plant, with no middlemen between you and production.',v2t:n=>`${n} SKUs, one brand`,v2d:'Filters, pumps, heat pumps, lights, ladders, waterfalls, fittings and water care under one brand.',
 v3t:'Proven in 20+ countries',v3d:'Equipment already installed in pools across four continents.',v4t:'Full product sheets',v4d:'Models, sizes and flow rates for every product, ready for your sales team.',
-secT:"Buy only genuine P.S. Technology products",secP:"Check that every product carries the P.S. Technology logo and buy only from authorized distributors. To verify a product or find an authorized distributor, write to us.",secB1:"Understood",secB2:"Verify a product",secSubj:"Product verification",rbT:"Volume rebate",rbP:"Get a 1% rebate on purchases over USD 100,000.",rbB:"Ask about rebates",rbSubj:"Rebate inquiry",dB:'Apply to become a distributor',dMail:'Distributor application',zoom:'Enlarge photo',title:'Pool System Technology · Pool equipment direct from the factory'},
+secT:"Buy only genuine P.S. Technology products",secP:"Check that every product carries the P.S. Technology logo and buy only from authorized distributors. To verify a product or find an authorized distributor, write to us.",secB1:"Understood",secB2:"Verify a product",secSubj:"Product verification",rbT:"Volume rebate",rbP:"Get a 3% rebate on purchases over USD 100,000.",rbB:"Ask about rebates",rbSubj:"Rebate inquiry",dB:'Apply to become a distributor',dMail:'Distributor application',zoom:'Enlarge photo',title:'Pool System Technology · Pool equipment direct from the factory'},
 es:{nFab:'Fábrica',nCat:'Productos',nNews:'Proyectos',nDist:'Distribuidores',ctaTop:'Conviértete en distribuidor',hEye:'Equipos para piscinas directo de fábrica',hT:'Equipos para piscinas <em>directo de fábrica</em>',
 hP:'Filtros, bombas, bombas de calor, luces LED, escaleras, cascadas y accesorios para piscinas residenciales y comerciales, fabricados en una planta de alrededor de 30 000 m² en Guangzhou, China, que exporta a más de 20 países.',
 hB1:'Conviértete en distribuidor',hB2:'Ver catálogo',cap1:'Bobinado de tanques de fibra de vidrio',cap2:'Nave de producción de tanques',cap3:'Línea de ensamblaje de bombas',
@@ -304,7 +328,7 @@ nEye:'Proyectos y noticias',nT:'Nuestros equipos en obra',nP:'Cuartos de máquin
 dEye:'Buscamos distribuidores',dT:'Conviértete en <em>distribuidor</em>',dSub:(n,m)=>`Lleva ${n} SKU directo de fábrica a tu mercado. Ya enviamos desde Guangzhou a más de 20 países de América, Europa, Medio Oriente, África y Asia-Pacífico. Tu país puede ser el siguiente.`,lg1:'Nuestra fábrica',lg2:m=>`Países a los que ya enviamos`,
 v1t:'Precios directo de fábrica',v1d:'Compra directo a la planta, sin intermediarios entre tú y la producción.',v2t:n=>`${n} SKU, una sola marca`,v2d:'Filtros, bombas, bombas de calor, luces, escaleras, cascadas, empotrables y tratamiento del agua bajo una misma marca.',
 v3t:'Probado en más de 20 países',v3d:'Equipos ya instalados en piscinas de cuatro continentes.',v4t:'Fichas técnicas completas',v4d:'Modelos, medidas y caudales de cada producto, listos para tu equipo de ventas.',
-secT:"Compra solo productos P.S. Technology originales",secP:"Revisa que cada producto tenga el logo P.S. Technology y compra solo con distribuidores autorizados. Para verificar un producto o encontrar un distribuidor autorizado, escríbenos.",secB1:"Entendido",secB2:"Verificar un producto",secSubj:"Verificación de producto",rbT:"Rebate por volumen",rbP:"Obtén un rebate del 1 % en compras mayores a USD 100 000.",rbB:"Consultar rebates",rbSubj:"Consulta de rebate",dB:'Postula como distribuidor',dMail:'Postulación de distribuidor',zoom:'Ampliar foto',title:'Pool System Technology · Equipos para piscinas directo de fábrica'},
+secT:"Compra solo productos P.S. Technology originales",secP:"Revisa que cada producto tenga el logo P.S. Technology y compra solo con distribuidores autorizados. Para verificar un producto o encontrar un distribuidor autorizado, escríbenos.",secB1:"Entendido",secB2:"Verificar un producto",secSubj:"Verificación de producto",rbT:"Rebate por volumen",rbP:"Obtén un rebate del 3% en compras mayores a USD 100 000.",rbB:"Consultar rebates",rbSubj:"Consulta de rebate",dB:'Postula como distribuidor',dMail:'Postulación de distribuidor',zoom:'Ampliar foto',title:'Pool System Technology · Equipos para piscinas directo de fábrica'},
 zh:{nFab:'工厂',nCat:'产品',nNews:'项目',nDist:'经销商',ctaTop:'成为经销商',hEye:'工厂直供泳池设备',hT:'泳池设备<em>工厂直供</em>',
 hP:'过滤器、水泵、热泵、LED 灯、扶梯、瀑布和配件，适用于家用和商用泳池，产自中国广州约 30,000 m² 的工厂，出口 20 多个国家。',
 hB1:'成为经销商',hB2:'查看产品目录',cap1:'玻璃钢罐体缠绕',cap2:'罐体生产车间',cap3:'水泵装配线',
@@ -319,7 +343,7 @@ dEye:'诚招经销商',dT:'成为<em>经销商</em>',dSub:(n,m)=>`把 ${n} 个�
 lg1:'我们的工厂',lg2:m=>`我们已发货的国家`,
 v1t:'工厂直供价格',v1d:'直接从工厂采购，您与生产之间没有中间商。',v2t:n=>`${n} 个 SKU，一个品牌`,v2d:'过滤器、水泵、热泵、灯具、扶梯、瀑布、预埋件和水处理，同一品牌。',
 v3t:'畅销 20 多个国家',v3d:'我们的设备已安装在四大洲的泳池中。',v4t:'完整技术资料',v4d:'每款产品的型号、尺寸和流量，方便您的销售团队使用。',
-secT:"只购买正品 P.S. Technology 产品",secP:"请确认每件产品都带有 P.S. Technology 标志，并只从授权经销商处购买。如需验证产品或查找授权经销商，请给我们写信。",secB1:"我知道了",secB2:"验证产品",secSubj:"产品验证",rbT:"批量返利",rbP:"单笔采购超过 100,000 美元可获得 1% 返利。",rbB:"咨询返利",rbSubj:"返利咨询",dB:'申请成为经销商',dMail:'经销商申请',zoom:'放大照片',title:'Pool System Technology · 工厂直供泳池设备'},
+secT:"只购买正品 P.S. Technology 产品",secP:"请确认每件产品都带有 P.S. Technology 标志，并只从授权经销商处购买。如需验证产品或查找授权经销商，请给我们写信。",secB1:"我知道了",secB2:"验证产品",secSubj:"产品验证",rbT:"批量返利",rbP:"采购金额超过 100,000 美元可获得 3% 返利。",rbB:"咨询返利",rbSubj:"返利咨询",dB:'申请成为经销商',dMail:'经销商申请',zoom:'放大照片',title:'Pool System Technology · 工厂直供泳池设备'},
 ru:{nFab:'Завод',nCat:'Продукция',nNews:'Проекты',nDist:'Дистрибьюторам',ctaTop:'Стать дистрибьютором',hEye:'Оборудование для бассейнов напрямую с завода',hT:'Оборудование для бассейнов <em>напрямую с завода</em>',
 hP:'Фильтры, насосы, тепловые насосы, светодиодные светильники, лестницы, водопады и закладные детали для частных и коммерческих бассейнов. Производство на заводе площадью около 30 000 м² в Гуанчжоу (Китай), экспорт более чем в 20 стран.',
 hB1:'Стать дистрибьютором',hB2:'Смотреть каталог',cap1:'Намотка стеклопластиковых корпусов',cap2:'Цех производства корпусов',cap3:'Линия сборки насосов',
@@ -334,7 +358,7 @@ dEye:'Ищем дистрибьюторов',dT:'Станьте <em>дистри
 lg1:'Наш завод',lg2:m=>`Страны, куда мы уже поставляем`,
 v1t:'Цены напрямую с завода',v1d:'Покупайте прямо у производителя, без посредников.',v2t:n=>`${n} SKU, один бренд`,v2d:'Фильтры, насосы, тепловые насосы, светильники, лестницы, водопады, закладные детали и обработка воды под одним брендом.',
 v3t:'Проверено в 20+ странах',v3d:'Оборудование уже установлено в бассейнах на четырёх континентах.',v4t:'Полные технические данные',v4d:'Модели, размеры и расход для каждого товара, готовые для вашего отдела продаж.',
-secT:"Покупайте только оригинальную продукцию P.S. Technology",secP:"Проверяйте, что на каждом товаре есть логотип P.S. Technology, и покупайте только у авторизованных дистрибьюторов. Чтобы проверить товар или найти авторизованного дистрибьютора, напишите нам.",secB1:"Понятно",secB2:"Проверить товар",secSubj:"Проверка товара",rbT:"Скидка за объём",rbP:"Получите возврат 1 % при покупке на сумму свыше 100 000 долларов США.",rbB:"Узнать о скидке",rbSubj:"Запрос о скидке",dB:'Подать заявку дистрибьютора',dMail:'Заявка дистрибьютора',zoom:'Увеличить фото',title:'Pool System Technology · Оборудование для бассейнов напрямую с завода'},
+secT:"Покупайте только оригинальную продукцию P.S. Technology",secP:"Проверяйте, что на каждом товаре есть логотип P.S. Technology, и покупайте только у авторизованных дистрибьюторов. Чтобы проверить товар или найти авторизованного дистрибьютора, напишите нам.",secB1:"Понятно",secB2:"Проверить товар",secSubj:"Проверка товара",rbT:"Скидка за объём",rbP:"Получите возврат 3 % при покупках на сумму свыше 100 000 долларов США.",rbB:"Узнать о скидке",rbSubj:"Запрос о скидке",dB:'Подать заявку дистрибьютора',dMail:'Заявка дистрибьютора',zoom:'Увеличить фото',title:'Pool System Technology · Оборудование для бассейнов напрямую с завода'},
 pt:{nFab:'Fábrica',nCat:'Produtos',nNews:'Projetos',nDist:'Distribuidores',ctaTop:'Seja um distribuidor',hEye:'Equipamentos para piscinas direto da fábrica',hT:'Equipamentos para piscinas <em>direto da fábrica</em>',
 hP:'Filtros, bombas, bombas de calor, luminárias LED, escadas, cascatas e acessórios para piscinas residenciais e comerciais, fabricados em uma planta de cerca de 30.000 m² em Guangzhou, China, que exporta para mais de 20 países.',
 hB1:'Seja um distribuidor',hB2:'Ver catálogo',cap1:'Bobinagem de tanques de fibra de vidro',cap2:'Galpão de produção de tanques',cap3:'Linha de montagem de bombas',
@@ -349,7 +373,7 @@ dEye:'Procuramos distribuidores',dT:'Seja um <em>distribuidor</em>',dSub:(n,m)=>
 lg1:'Nossa fábrica',lg2:m=>`Países para onde já enviamos`,
 v1t:'Preços direto da fábrica',v1d:'Compre direto da planta, sem intermediários entre você e a produção.',v2t:n=>`${n} SKUs, uma só marca`,v2d:'Filtros, bombas, bombas de calor, luminárias, escadas, cascatas, dispositivos de embutir e tratamento da água sob a mesma marca.',
 v3t:'Comprovado em mais de 20 países',v3d:'Equipamentos já instalados em piscinas de quatro continentes.',v4t:'Fichas técnicas completas',v4d:'Modelos, medidas e vazões de cada produto, prontos para a sua equipe de vendas.',
-secT:"Compre apenas produtos P.S. Technology originais",secP:"Verifique se cada produto tem o logotipo P.S. Technology e compre apenas de distribuidores autorizados. Para verificar um produto ou encontrar um distribuidor autorizado, escreva para nós.",secB1:"Entendi",secB2:"Verificar um produto",secSubj:"Verificação de produto",rbT:"Rebate por volume",rbP:"Ganhe um rebate de 1% em compras acima de USD 100.000.",rbB:"Consultar rebates",rbSubj:"Consulta de rebate",dB:'Candidate-se como distribuidor',dMail:'Candidatura de distribuidor',zoom:'Ampliar foto',title:'Pool System Technology · Equipamentos para piscinas direto da fábrica'}};
+secT:"Compre apenas produtos P.S. Technology originais",secP:"Verifique se cada produto tem o logotipo P.S. Technology e compre apenas de distribuidores autorizados. Para verificar um produto ou encontrar um distribuidor autorizado, escreva para nós.",secB1:"Entendi",secB2:"Verificar um produto",secSubj:"Verificação de produto",rbT:"Rebate por volume",rbP:"Ganhe um rebate de 3% em compras acima de USD 100.000.",rbB:"Consultar rebates",rbSubj:"Consulta de rebate",dB:'Candidate-se como distribuidor',dMail:'Candidatura de distribuidor',zoom:'Ampliar foto',title:'Pool System Technology · Equipamentos para piscinas direto da fábrica'}};
 
 const N=[
 {d:'2020-10-27',f:['obra-2020b-1','obra-2020b-2'],tag:['China','China','中国','Китай','China'],
@@ -406,7 +430,7 @@ function idioma(){
   $('cIntro').textContent=t('cIntro',SKU);$('dSub').textContent=t('dSub',SKU,NA);$('lg2').textContent=t('lg2',NA);document.querySelectorAll('.mapa title[data-en]').forEach(e=>e.textContent=e.dataset[L]);$('v2t').textContent=t('v2t',SKU);
   const st=t('st');$('cifras').innerHTML=[SKU,D.cats.length,'30,000','20+'].map((n,i)=>`<div><b>${i===2?{es:'30 000',ru:'30 000',pt:'30.000'}[L]||n:n}</b><span>${esc(st[i][0])}</span></div>`).join('');
   $('chips').innerHTML=D.cats.map(c=>`<a href="#${c.id}">${esc(c.n[k()])}</a>`).join('');
-  $('aplicar').href='mailto:'+CORREO+'?subject='+encodeURIComponent(t('dMail'));$('avisoMail').href='mailto:'+CORREO+'?subject='+encodeURIComponent(t('secSubj'));
+  $('aplicar').href='mailto:'+CORREO+'?subject='+encodeURIComponent(t('dMail'));$('avisoMail').href='mailto:'+CORREO+'?subject='+encodeURIComponent(t('secSubj'));$('rbMail').href='mailto:'+CORREO+'?subject='+encodeURIComponent(t('rbSubj'));
   document.title=t('title');
   draw();notas();
 }
@@ -417,13 +441,12 @@ $('notas').addEventListener('click',e=>{const b=e.target.closest('[data-img]');i
 $('visor').addEventListener('click',e=>{if(e.target.closest('.cerrar')||e.target===$('visor'))$('visor').close()});
 $('q').addEventListener('input',draw);
 idioma();
-const REBATE=false;
-const pop=(id,key,delay)=>{try{if(sessionStorage.getItem(key))return}catch(e){}setTimeout(()=>{if(document.querySelector('dialog[open]'))return;$(id).showModal()},delay)};
-const cierra=(id,key)=>{$(id).close();try{sessionStorage.setItem(key,'1')}catch(e){}};
-$('aviso').addEventListener('click',e=>{if(e.target.closest('.cerrar')||e.target.id==='avisoOk'||e.target===$('aviso'))cierra('aviso','ps-sec')});
-$('aviso').addEventListener('cancel',()=>{try{sessionStorage.setItem('ps-sec','1')}catch(e){}});
-$('avisoMail').addEventListener('click',()=>{try{sessionStorage.setItem('ps-sec','1')}catch(e){}});
-pop('aviso','ps-sec',1500);
+const fShow=(id,key,delay)=>{try{if(sessionStorage.getItem(key))return}catch(e){}setTimeout(()=>{$(id).hidden=false},delay)};
+const fHide=(id,key)=>{$(id).hidden=true;try{sessionStorage.setItem(key,'1')}catch(e){}};
+const angosto=()=>matchMedia('(max-width:640px)').matches;
+$('fAuth').querySelector('.fx').addEventListener('click',()=>{fHide('fAuth','ps-sec');if(angosto())fShow('fRebate','ps-rb',800)});
+$('fRebate').querySelector('.fx').addEventListener('click',()=>fHide('fRebate','ps-rb'));
+fShow('fAuth','ps-sec',1500);let authVisto=false;try{authVisto=!!sessionStorage.getItem('ps-sec')}catch(e){}if(!angosto()||authVisto)fShow('fRebate','ps-rb',4000);
 }
 </script>
 </body>
