@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pool System Technology · Pool equipment direct from the factory</title>
-<meta name="claude:search" content="Sitio web de la marca Pool System Technology (P.S. Technology), en inglés con botón para pasar a español. Inicio con video y fotos de la fábrica de tanques de fibra de vidrio y la línea de ensamblaje, catálogo de 279 SKU en 8 categorías (filtros, bombas, luces LED, escaleras, limpieza y tratamiento, empotrables, accesorios, cascadas) con buscador y fichas, sección de proyectos con fotos de obras en Vietnam y China, y franja para hacerse distribuidor con mapa mundial y flechas desde la fábrica. Diseño azul y blanco con acentos amarillos.">
+<meta name="claude:search" content="Sitio web de la marca Pool System Technology (P.S. TECHNOLOGY), en inglés con botón para pasar a español. Inicio con video y fotos de la fábrica de tanques de fibra de vidrio y la línea de ensamblaje, catálogo de 279 SKU en 8 categorías (filtros, bombas, luces LED, escaleras, limpieza y tratamiento, empotrables, accesorios, cascadas) con buscador y fichas, sección de proyectos con fotos de obras en Vietnam y China, y franja para hacerse distribuidor con mapa mundial y flechas desde la fábrica. Diseño azul y blanco con acentos amarillos.">
 <meta name="description" content="Pool System Technology: filters, pumps, LED lights, ladders, waterfalls and pool fittings, direct from our factory in Guangzhou. Become a distributor.">
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -42,6 +42,8 @@ h1{font-size:clamp(38px,5.6vw,66px);font-weight:900;letter-spacing:-.01em}
 h1 em{font-style:normal;color:var(--sol)}
 .hero p.lead{font-size:19px;max-width:32em;opacity:.93;margin:18px 0 26px}
 .acciones{display:flex;flex-wrap:wrap;gap:12px}
+.visitas{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:9px 16px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);color:#fff}
+.visitas[hidden]{display:none}.visitas svg{color:var(--sol)}.visitas b{font:800 20px Saira,sans-serif;letter-spacing:.02em}.visitas span{font-size:14px;opacity:.9}
 .cifras{display:flex;flex-wrap:wrap;gap:18px 34px;margin-top:34px}
 .cifras b{display:block;font-family:Saira,sans-serif;font-size:clamp(28px,3vw,38px);line-height:1;color:#fff}
 .cifras span{font-size:13px;opacity:.82;line-height:1.3;display:block;margin-top:4px}
@@ -206,7 +208,7 @@ dialog::backdrop{background:rgba(6,30,60,.6)}
 </head>
 <body>
 <header class="top"><div class="w">
-<a class="marca" href="#home" aria-label="P.S. Technology®"><img src="img/logo-ps.png" alt="P.S. Technology®" width="57" height="46"><sup class="reg" aria-hidden="true">®</sup></a>
+<a class="marca" href="#home" aria-label="P.S. TECHNOLOGY®"><img src="img/logo-ps.png" alt="P.S. TECHNOLOGY®" width="57" height="46"><sup class="reg" aria-hidden="true">®</sup></a>
 <nav aria-label="Main">
 <a href="#factory" data-t="nFab">Factory</a><a href="#catalog" data-t="nCat">Products</a><a href="#news" data-t="nNews">Projects</a><a href="#distributors" data-t="nDist">Distributors</a>
 </nav>
@@ -221,6 +223,7 @@ dialog::backdrop{background:rgba(6,30,60,.6)}
 <p class="lead" data-t="hP">Filters, pumps, heat pumps, LED lights, ladders, waterfalls and fittings for residential and commercial pools, built in a plant of around 30,000 m² in Guangzhou, China, that exports to more than 20 countries.</p>
 <div class="acciones"><a class="btn sol big" href="#distributors" data-t="hB1">Become a distributor</a><a class="btn linea big" href="#catalog" data-t="hB2">View catalog</a></div>
 <div class="cifras" id="cifras"></div>
+<div class="visitas" id="visitas" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 5C6.5 5 2.7 9.3 1.5 12c1.2 2.7 5 7 10.5 7s9.3-4.3 10.5-7C21.3 9.3 17.5 5 12 5zm0 11.5a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9zm0-2.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4z" fill="currentColor"/></svg><b id="visN"></b><span data-t="visT">Visits to our pages</span></div>
 </div>
 <div class="galeria">
 <figure class="v"><video src="img/fabrica-video.mp4" poster="img/fabrica-video-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Fiberglass filter tank being wound at the factory"></video><figcaption data-t="cap1">Fiberglass tank winding</figcaption></figure>
@@ -288,14 +291,14 @@ dialog::backdrop{background:rgba(6,30,60,.6)}
 <div class="cierre"><a class="btn sol big" id="aplicar" href="#" data-t="dB">Apply to become a distributor</a><span class="mail" data-correo></span></div>
 </div></section>
 </main>
-<footer><div class="w"><span>© Pool System Technology · P.S. Technology®</span><span data-correo></span><p class="legal" data-t="legal"></p></div></footer>
+<footer><div class="w"><span>© Pool System Technology · P.S. TECHNOLOGY®</span><span data-correo></span><p class="legal" data-t="legal"></p></div></footer>
 <dialog id="ficha" aria-label="Product sheet"><div class="dlg" id="fichaC"></div></dialog>
 <div class="flota" id="flota" aria-live="polite">
 <aside class="fcard rb" id="fRebate" hidden><button class="fx" aria-label="Close">×</button><div class="ficon" aria-hidden="true"><span>3%</span></div>
 <h3><span aria-hidden="true">🎁 </span><span data-t="rbT">Volume rebate</span></h3><div class="rbl"><b>+3%</b><span data-t="rbP"></span></div>
 <a class="flink" id="rbMail" href="#" data-t="rbB">Ask about rebates</a></aside>
 <aside class="fcard au" id="fAuth" hidden><button class="fx" aria-label="Close">×</button><div class="ficon" aria-hidden="true"><svg viewBox="0 0 48 48" width="34" height="34"><path d="M24 4 8 10v12c0 10 7 18 16 22 9-4 16-12 16-22V10z" fill="#0850a0"/><path d="m16 24 6 6 11-12" fill="none" stroke="#ffd23f" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-<h3 data-t="secT"></h3><div class="aul"><img src="img/logo-ps.png" alt="P.S. Technology®" width="45" height="36"><div><p data-t="secP"></p><a class="amail" id="avisoMail" href="#" data-correo></a></div></div>
+<h3 data-t="secT"></h3><div class="aul"><img src="img/logo-ps.png" alt="P.S. TECHNOLOGY®" width="45" height="36"><div><p data-t="secP"></p><a class="amail" id="avisoMail" href="#" data-correo></a></div></div>
 </aside>
 </div>
 <dialog id="visor" aria-label="Photo"><button class="cerrar" aria-label="Close">×</button><img id="visorI" alt=""></dialog>
@@ -306,7 +309,7 @@ const D={"cats": [{"id": "filtros", "n": ["Filters", "Filtros", "过滤器", "Ф
 const T={
 en:{nFab:'Factory',nCat:'Products',nNews:'Projects',nDist:'Distributors',ctaTop:'Become a distributor',hEye:'Factory-direct pool equipment',hT:'Pool equipment <em>straight from the factory</em>',
 hP:'Filters, pumps, heat pumps, LED lights, ladders, waterfalls and fittings for residential and commercial pools, built in a plant of around 30,000 m² in Guangzhou, China, that exports to more than 20 countries.',
-hB1:'Become a distributor',hB2:'View catalog',cap1:'Fiberglass tank winding',cap2:'Tank production hall',cap3:'Pump assembly line',
+visT:'Visits to our pages',hB1:'Become a distributor',hB2:'View catalog',cap1:'Fiberglass tank winding',cap2:'Tank production hall',cap3:'Pump assembly line',
 fEye:'Our factory',fT:'We build what we sell',fP:'Our tanks are wound and finished in our own plant in Guangzhou, and our pumps are assembled on our own line. That is how we keep quality and price under control for every distributor.',
 p1t:'Plant of around 30,000 m²',p1d:'Tank winding, finishing and pump assembly in Guangzhou, China.',p2t:'100% fiberglass and resin tanks',p2d:'Double-winding Superb series with a 10-year tank service life and a 2-year warranty.',
 p3t:'100% copper motor winding',p3d:'Self-priming pumps with T1 thermal protection, class F insulation and IP55.',p4t:'Exported to more than 20 countries',p4d:'Southeast Asia, the Middle East, Europe and South America.',
@@ -317,10 +320,10 @@ nEye:'Projects & news',nT:'Our equipment at work',nP:'Plant rooms built with fil
 dEye:'Distributors wanted',dT:'Become a <em>distributor</em>',dSub:(n,m)=>`Take ${n} factory-direct SKUs to your market. We already ship from Guangzhou to more than 20 countries across the Americas, Europe, the Middle East, Africa and Asia-Pacific. Your country can be next.`,lg1:'Our factory',lg2:m=>`Countries we already ship to`,
 v1t:'Factory-direct prices',v1d:'Buy straight from the plant, with no middlemen between you and production.',v2t:n=>`${n} SKUs, one brand`,v2d:'Filters, pumps, heat pumps, lights, ladders, waterfalls, fittings and water care under one brand.',
 v3t:'Proven in 20+ countries',v3d:'Equipment already installed in pools across four continents.',v4t:'Full product sheets',v4d:'Models, sizes and flow rates for every product, ready for your sales team.',
-secT:"P.S.® Protects you from copies and scams!",secP:"Verify a product's originality by sending an email to:",legal:"P.S. Technology® and the P.S. logo are registered trademarks. Any use without authorization is prohibited.",secB1:"Understood",secB2:"Verify a product",secSubj:"Product verification",rbT:"Volume rebate",rbP:"Get a 3% rebate on purchases over USD 100,000.",rbB:"Ask about rebates",rbSubj:"Rebate inquiry",dB:'Apply to become a distributor',dMail:'Distributor application',zoom:'Enlarge photo',title:'Pool System Technology · Pool equipment direct from the factory'},
+secT:"P.S. TECHNOLOGY® Protects you from copies and scams!",secP:"Verify a product's originality by sending an email to:",legal:"P.S. TECHNOLOGY® and the P.S. TECHNOLOGY logo are registered trademarks. Any use without authorization is prohibited.",secB1:"Understood",secB2:"Verify a product",secSubj:"Product verification",rbT:"Volume rebate",rbP:"Get a 3% rebate on purchases over USD 100,000.",rbB:"Ask about rebates",rbSubj:"Rebate inquiry",dB:'Apply to become a distributor',dMail:'Distributor application',zoom:'Enlarge photo',title:'Pool System Technology · Pool equipment direct from the factory'},
 es:{nFab:'Fábrica',nCat:'Productos',nNews:'Proyectos',nDist:'Distribuidores',ctaTop:'Conviértete en distribuidor',hEye:'Equipos para piscinas directo de fábrica',hT:'Equipos para piscinas <em>directo de fábrica</em>',
 hP:'Filtros, bombas, bombas de calor, luces LED, escaleras, cascadas y accesorios para piscinas residenciales y comerciales, fabricados en una planta de alrededor de 30 000 m² en Guangzhou, China, que exporta a más de 20 países.',
-hB1:'Conviértete en distribuidor',hB2:'Ver catálogo',cap1:'Bobinado de tanques de fibra de vidrio',cap2:'Nave de producción de tanques',cap3:'Línea de ensamblaje de bombas',
+visT:'Visitas a nuestras páginas',hB1:'Conviértete en distribuidor',hB2:'Ver catálogo',cap1:'Bobinado de tanques de fibra de vidrio',cap2:'Nave de producción de tanques',cap3:'Línea de ensamblaje de bombas',
 fEye:'Nuestra fábrica',fT:'Fabricamos lo que vendemos',fP:'Nuestros tanques se bobinan y terminan en nuestra propia planta en Guangzhou, y nuestras bombas se ensamblan en nuestra propia línea. Así controlamos la calidad y el precio para cada distribuidor.',
 p1t:'Planta de alrededor de 30 000 m²',p1d:'Bobinado y acabado de tanques y ensamblaje de bombas en Guangzhou, China.',p2t:'Tanques 100 % fibra de vidrio y resina',p2d:'Serie Superb de doble bobina, con vida útil del tanque de 10 años y garantía de 2 años.',
 p3t:'Motores con bobinado 100 % cobre',p3d:'Bombas autocebantes con protector térmico T1, aislamiento clase F e IP55.',p4t:'Exportamos a más de 20 países',p4d:'Sudeste Asiático, Medio Oriente, Europa y Sudamérica.',
@@ -331,10 +334,10 @@ nEye:'Proyectos y noticias',nT:'Nuestros equipos en obra',nP:'Cuartos de máquin
 dEye:'Buscamos distribuidores',dT:'Conviértete en <em>distribuidor</em>',dSub:(n,m)=>`Lleva ${n} SKU directo de fábrica a tu mercado. Ya enviamos desde Guangzhou a más de 20 países de América, Europa, Medio Oriente, África y Asia-Pacífico. Tu país puede ser el siguiente.`,lg1:'Nuestra fábrica',lg2:m=>`Países a los que ya enviamos`,
 v1t:'Precios directo de fábrica',v1d:'Compra directo a la planta, sin intermediarios entre tú y la producción.',v2t:n=>`${n} SKU, una sola marca`,v2d:'Filtros, bombas, bombas de calor, luces, escaleras, cascadas, empotrables y tratamiento del agua bajo una misma marca.',
 v3t:'Probado en más de 20 países',v3d:'Equipos ya instalados en piscinas de cuatro continentes.',v4t:'Fichas técnicas completas',v4d:'Modelos, medidas y caudales de cada producto, listos para tu equipo de ventas.',
-secT:"¡P.S.® te Protege de copias o estafas!",secP:"Verifica la originalidad de un producto enviando un email a:",legal:"P.S. Technology® y el logo P.S. son marcas registradas. Se prohíbe su uso sin autorización.",secB1:"Entendido",secB2:"Verificar un producto",secSubj:"Verificación de producto",rbT:"Rebate por volumen",rbP:"Obtén un rebate del 3% en compras mayores a USD 100 000.",rbB:"Consultar rebates",rbSubj:"Consulta de rebate",dB:'Postula como distribuidor',dMail:'Postulación de distribuidor',zoom:'Ampliar foto',title:'Pool System Technology · Equipos para piscinas directo de fábrica'},
+secT:"¡P.S. TECHNOLOGY® te Protege de copias o estafas!",secP:"Verifica la originalidad de un producto enviando un email a:",legal:"P.S. TECHNOLOGY® y el logo P.S. TECHNOLOGY son marcas registradas. Se prohíbe su uso sin autorización.",secB1:"Entendido",secB2:"Verificar un producto",secSubj:"Verificación de producto",rbT:"Rebate por volumen",rbP:"Obtén un rebate del 3% en compras mayores a USD 100 000.",rbB:"Consultar rebates",rbSubj:"Consulta de rebate",dB:'Postula como distribuidor',dMail:'Postulación de distribuidor',zoom:'Ampliar foto',title:'Pool System Technology · Equipos para piscinas directo de fábrica'},
 zh:{nFab:'工厂',nCat:'产品',nNews:'项目',nDist:'经销商',ctaTop:'成为经销商',hEye:'工厂直供泳池设备',hT:'泳池设备<em>工厂直供</em>',
 hP:'过滤器、水泵、热泵、LED 灯、扶梯、瀑布和配件，适用于家用和商用泳池，产自中国广州约 30,000 m² 的工厂，出口 20 多个国家。',
-hB1:'成为经销商',hB2:'查看产品目录',cap1:'玻璃钢罐体缠绕',cap2:'罐体生产车间',cap3:'水泵装配线',
+visT:'我们网页的访问量',hB1:'成为经销商',hB2:'查看产品目录',cap1:'玻璃钢罐体缠绕',cap2:'罐体生产车间',cap3:'水泵装配线',
 fEye:'我们的工厂',fT:'我们生产所售的产品',fP:'我们的罐体在广州自有工厂缠绕和精加工，水泵在自有生产线上装配。这样我们就能为每一位经销商把控质量和价格。',
 p1t:'约 30,000 m² 的工厂',p1d:'在中国广州进行罐体缠绕、精加工和水泵装配。',p2t:'100% 玻璃纤维和树脂罐体',p2d:'Superb 双层缠绕系列，罐体使用寿命 10 年，保修 2 年。',
 p3t:'电机 100% 铜线绕组',p3d:'自吸泵，T1 热保护、F 级绝缘、IP55 防护。',p4t:'出口 20 多个国家',p4d:'东南亚、中东、欧洲和南美。',
@@ -346,10 +349,10 @@ dEye:'诚招经销商',dT:'成为<em>经销商</em>',dSub:(n,m)=>`把 ${n} 个�
 lg1:'我们的工厂',lg2:m=>`我们已发货的国家`,
 v1t:'工厂直供价格',v1d:'直接从工厂采购，您与生产之间没有中间商。',v2t:n=>`${n} 个 SKU，一个品牌`,v2d:'过滤器、水泵、热泵、灯具、扶梯、瀑布、预埋件和水处理，同一品牌。',
 v3t:'畅销 20 多个国家',v3d:'我们的设备已安装在四大洲的泳池中。',v4t:'完整技术资料',v4d:'每款产品的型号、尺寸和流量，方便您的销售团队使用。',
-secT:"P.S.® 保护您免受仿冒与诈骗！",secP:"如需验证产品是否为正品，请发送邮件至：",legal:"P.S. Technology® 及 P.S. 标志均为注册商标。未经授权，禁止使用。",secB1:"我知道了",secB2:"验证产品",secSubj:"产品验证",rbT:"批量返利",rbP:"采购金额超过 100,000 美元可获得 3% 返利。",rbB:"咨询返利",rbSubj:"返利咨询",dB:'申请成为经销商',dMail:'经销商申请',zoom:'放大照片',title:'Pool System Technology · 工厂直供泳池设备'},
+secT:"P.S. TECHNOLOGY® 保护您免受仿冒与诈骗！",secP:"如需验证产品是否为正品，请发送邮件至：",legal:"P.S. TECHNOLOGY® 及 P.S. TECHNOLOGY 标志均为注册商标。未经授权，禁止使用。",secB1:"我知道了",secB2:"验证产品",secSubj:"产品验证",rbT:"批量返利",rbP:"采购金额超过 100,000 美元可获得 3% 返利。",rbB:"咨询返利",rbSubj:"返利咨询",dB:'申请成为经销商',dMail:'经销商申请',zoom:'放大照片',title:'Pool System Technology · 工厂直供泳池设备'},
 ru:{nFab:'Завод',nCat:'Продукция',nNews:'Проекты',nDist:'Дистрибьюторам',ctaTop:'Стать дистрибьютором',hEye:'Оборудование для бассейнов напрямую с завода',hT:'Оборудование для бассейнов <em>напрямую с завода</em>',
 hP:'Фильтры, насосы, тепловые насосы, светодиодные светильники, лестницы, водопады и закладные детали для частных и коммерческих бассейнов. Производство на заводе площадью около 30 000 м² в Гуанчжоу (Китай), экспорт более чем в 20 стран.',
-hB1:'Стать дистрибьютором',hB2:'Смотреть каталог',cap1:'Намотка стеклопластиковых корпусов',cap2:'Цех производства корпусов',cap3:'Линия сборки насосов',
+visT:'Посещений наших страниц',hB1:'Стать дистрибьютором',hB2:'Смотреть каталог',cap1:'Намотка стеклопластиковых корпусов',cap2:'Цех производства корпусов',cap3:'Линия сборки насосов',
 fEye:'Наш завод',fT:'Мы производим то, что продаём',fP:'Корпуса фильтров наматываются и отделываются на нашем собственном заводе в Гуанчжоу, а насосы собираются на собственной линии. Так мы контролируем качество и цену для каждого дистрибьютора.',
 p1t:'Завод площадью около 30 000 м²',p1d:'Намотка и отделка корпусов, сборка насосов в Гуанчжоу, Китай.',p2t:'Корпуса из 100 % стекловолокна и смолы',p2d:'Серия Superb с двойной намоткой: срок службы корпуса 10 лет, гарантия 2 года.',
 p3t:'Обмотка двигателя из 100 % меди',p3d:'Самовсасывающие насосы с тепловой защитой T1, изоляцией класса F и IP55.',p4t:'Экспорт более чем в 20 стран',p4d:'Юго-Восточная Азия, Ближний Восток, Европа и Южная Америка.',
@@ -361,10 +364,10 @@ dEye:'Ищем дистрибьюторов',dT:'Станьте <em>дистри
 lg1:'Наш завод',lg2:m=>`Страны, куда мы уже поставляем`,
 v1t:'Цены напрямую с завода',v1d:'Покупайте прямо у производителя, без посредников.',v2t:n=>`${n} SKU, один бренд`,v2d:'Фильтры, насосы, тепловые насосы, светильники, лестницы, водопады, закладные детали и обработка воды под одним брендом.',
 v3t:'Проверено в 20+ странах',v3d:'Оборудование уже установлено в бассейнах на четырёх континентах.',v4t:'Полные технические данные',v4d:'Модели, размеры и расход для каждого товара, готовые для вашего отдела продаж.',
-secT:"P.S.® защищает вас от подделок и мошенничества!",secP:"Проверьте подлинность товара, отправив письмо на адрес:",legal:"P.S. Technology® и логотип P.S. являются зарегистрированными товарными знаками. Использование без разрешения запрещено.",secB1:"Понятно",secB2:"Проверить товар",secSubj:"Проверка товара",rbT:"Скидка за объём",rbP:"Получите возврат 3 % при покупках на сумму свыше 100 000 долларов США.",rbB:"Узнать о скидке",rbSubj:"Запрос о скидке",dB:'Подать заявку дистрибьютора',dMail:'Заявка дистрибьютора',zoom:'Увеличить фото',title:'Pool System Technology · Оборудование для бассейнов напрямую с завода'},
+secT:"P.S. TECHNOLOGY® защищает вас от подделок и мошенничества!",secP:"Проверьте подлинность товара, отправив письмо на адрес:",legal:"P.S. TECHNOLOGY® и логотип P.S. TECHNOLOGY являются зарегистрированными товарными знаками. Использование без разрешения запрещено.",secB1:"Понятно",secB2:"Проверить товар",secSubj:"Проверка товара",rbT:"Скидка за объём",rbP:"Получите возврат 3 % при покупках на сумму свыше 100 000 долларов США.",rbB:"Узнать о скидке",rbSubj:"Запрос о скидке",dB:'Подать заявку дистрибьютора',dMail:'Заявка дистрибьютора',zoom:'Увеличить фото',title:'Pool System Technology · Оборудование для бассейнов напрямую с завода'},
 pt:{nFab:'Fábrica',nCat:'Produtos',nNews:'Projetos',nDist:'Distribuidores',ctaTop:'Seja um distribuidor',hEye:'Equipamentos para piscinas direto da fábrica',hT:'Equipamentos para piscinas <em>direto da fábrica</em>',
 hP:'Filtros, bombas, bombas de calor, luminárias LED, escadas, cascatas e acessórios para piscinas residenciais e comerciais, fabricados em uma planta de cerca de 30.000 m² em Guangzhou, China, que exporta para mais de 20 países.',
-hB1:'Seja um distribuidor',hB2:'Ver catálogo',cap1:'Bobinagem de tanques de fibra de vidro',cap2:'Galpão de produção de tanques',cap3:'Linha de montagem de bombas',
+visT:'Visitas às nossas páginas',hB1:'Seja um distribuidor',hB2:'Ver catálogo',cap1:'Bobinagem de tanques de fibra de vidro',cap2:'Galpão de produção de tanques',cap3:'Linha de montagem de bombas',
 fEye:'Nossa fábrica',fT:'Fabricamos o que vendemos',fP:'Nossos tanques são bobinados e acabados em nossa própria planta em Guangzhou, e nossas bombas são montadas em nossa própria linha. É assim que controlamos a qualidade e o preço para cada distribuidor.',
 p1t:'Planta de cerca de 30.000 m²',p1d:'Bobinagem e acabamento de tanques e montagem de bombas em Guangzhou, China.',p2t:'Tanques 100% fibra de vidro e resina',p2d:'Série Superb de dupla bobinagem, com vida útil do tanque de 10 anos e garantia de 2 anos.',
 p3t:'Enrolamento do motor 100% cobre',p3d:'Bombas autoescorvantes com protetor térmico T1, isolamento classe F e IP55.',p4t:'Exportamos para mais de 20 países',p4d:'Sudeste Asiático, Oriente Médio, Europa e América do Sul.',
@@ -376,7 +379,7 @@ dEye:'Procuramos distribuidores',dT:'Seja um <em>distribuidor</em>',dSub:(n,m)=>
 lg1:'Nossa fábrica',lg2:m=>`Países para onde já enviamos`,
 v1t:'Preços direto da fábrica',v1d:'Compre direto da planta, sem intermediários entre você e a produção.',v2t:n=>`${n} SKUs, uma só marca`,v2d:'Filtros, bombas, bombas de calor, luminárias, escadas, cascatas, dispositivos de embutir e tratamento da água sob a mesma marca.',
 v3t:'Comprovado em mais de 20 países',v3d:'Equipamentos já instalados em piscinas de quatro continentes.',v4t:'Fichas técnicas completas',v4d:'Modelos, medidas e vazões de cada produto, prontos para a sua equipe de vendas.',
-secT:"P.S.® te Protege contra cópias e golpes!",secP:"Verifique a originalidade de um produto enviando um e-mail para:",legal:"P.S. Technology® e o logotipo P.S. são marcas registradas. É proibido o uso sem autorização.",secB1:"Entendi",secB2:"Verificar um produto",secSubj:"Verificação de produto",rbT:"Rebate por volume",rbP:"Ganhe um rebate de 3% em compras acima de USD 100.000.",rbB:"Consultar rebates",rbSubj:"Consulta de rebate",dB:'Candidate-se como distribuidor',dMail:'Candidatura de distribuidor',zoom:'Ampliar foto',title:'Pool System Technology · Equipamentos para piscinas direto da fábrica'}};
+secT:"P.S. TECHNOLOGY® te Protege contra cópias e golpes!",secP:"Verifique a originalidade de um produto enviando um e-mail para:",legal:"P.S. TECHNOLOGY® e o logotipo P.S. TECHNOLOGY são marcas registradas. É proibido o uso sem autorização.",secB1:"Entendi",secB2:"Verificar um produto",secSubj:"Verificação de produto",rbT:"Rebate por volume",rbP:"Ganhe um rebate de 3% em compras acima de USD 100.000.",rbB:"Consultar rebates",rbSubj:"Consulta de rebate",dB:'Candidate-se como distribuidor',dMail:'Candidatura de distribuidor',zoom:'Ampliar foto',title:'Pool System Technology · Equipamentos para piscinas direto da fábrica'}};
 
 const N=[
 {d:'2020-10-27',f:['obra-2020b-1','obra-2020b-2'],tag:['China','China','中国','Китай','China'],
@@ -390,6 +393,10 @@ const N=[
  p:['Top-mount fiberglass sand filters with multiport valves and self-priming pumps, supplied from our factory for a project in the Vietnamese market.','Filtros de arena de fibra de vidrio de montaje superior con válvulas multiport y bombas autocebantes, suministrados desde nuestra fábrica para un proyecto en el mercado de Vietnam.','顶出式玻璃钢砂缸配多路阀和自吸泵，由我们工厂为越南市场的一个项目供货。','Стеклопластиковые песочные фильтры с верхним многоходовым клапаном и самовсасывающие насосы, поставленные нашим заводом для проекта на рынке Вьетнама.','Filtros de areia em fibra de vidro de montagem superior com válvulas seletoras e bombas autoescorvantes, fornecidos pela nossa fábrica para um projeto no mercado vietnamita.']}];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const $=i=>document.getElementById(i);
+const VIS_BASE=10000,VIS_KEY=/(^|\.)poolsystemtechnology\.com$/.test(location.hostname)?'visitas':'visitas-prueba';let visCount=null;
+const visFmt=n=>{const x=String(n);const sep={en:',',zh:',',es:'\u00a0',ru:'\u00a0',pt:'.'}[L]||',';return x.replace(/\B(?=(\d{3})+(?!\d))/g,sep)};
+const visShow=()=>{if(visCount===null)return;$('visN').textContent=visFmt(VIS_BASE+visCount);$('visitas').hidden=false};
+fetch('https://abacus.jasoncameron.dev/hit/poolsystemtechnology/'+VIS_KEY).then(r=>r.ok?r.json():null).then(j=>{if(j&&typeof j.value==='number'){visCount=j.value;visShow()}}).catch(()=>{});
 const SKU=D.items.reduce((n,p)=>n+p.sku,0);
 const NA=document.querySelectorAll('.mapa .pin').length;
 const LS=['en','es','zh','ru','pt'];
@@ -431,7 +438,7 @@ function idioma(){
   document.querySelectorAll('.mapa [data-en]').forEach(e=>e.textContent=e.dataset[L]);
   $('lang').value=L;
   $('cIntro').textContent=t('cIntro',SKU);$('dSub').textContent=t('dSub',SKU,NA);$('lg2').textContent=t('lg2',NA);document.querySelectorAll('.mapa title[data-en]').forEach(e=>e.textContent=e.dataset[L]);$('v2t').textContent=t('v2t',SKU);
-  const st=t('st');$('cifras').innerHTML=[SKU,D.cats.length,'30,000','20+'].map((n,i)=>`<div><b>${i===2?{es:'30 000',ru:'30 000',pt:'30.000'}[L]||n:n}</b><span>${esc(st[i][0])}</span></div>`).join('');
+  const st=t('st');visShow();$('cifras').innerHTML=[SKU,D.cats.length,'30,000','20+'].map((n,i)=>`<div><b>${i===2?{es:'30 000',ru:'30 000',pt:'30.000'}[L]||n:n}</b><span>${esc(st[i][0])}</span></div>`).join('');
   $('chips').innerHTML=D.cats.map(c=>`<a href="#${c.id}">${esc(c.n[k()])}</a>`).join('');
   $('aplicar').href='mailto:'+CORREO+'?subject='+encodeURIComponent(t('dMail'));$('avisoMail').href='mailto:'+CORREO+'?subject='+encodeURIComponent(t('secSubj'));$('rbMail').href='mailto:'+CORREO+'?subject='+encodeURIComponent(t('rbSubj'));
   document.title=t('title');
@@ -444,6 +451,7 @@ $('notas').addEventListener('click',e=>{const b=e.target.closest('[data-img]');i
 $('visor').addEventListener('click',e=>{if(e.target.closest('.cerrar')||e.target===$('visor'))$('visor').close()});
 $('q').addEventListener('input',draw);
 idioma();
+
 const fShow=(id,key,delay)=>{try{if(sessionStorage.getItem(key))return}catch(e){}setTimeout(()=>{$(id).hidden=false},delay)};
 const fHide=(id,key)=>{$(id).hidden=true;try{sessionStorage.setItem(key,'1')}catch(e){}};
 const angosto=()=>matchMedia('(max-width:640px)').matches;
